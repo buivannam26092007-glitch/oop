@@ -1,0 +1,2 @@
+NV01|Nguyen Thi Lan|0901122334|lan@thuvien.vn|Thu thu|8000000
+NV02|Tran Van Hung|0902233445|hung@thuvien.vn|Quan ly kho|10000000
