@@ -1,4 +1,0 @@
-GiaoTrinh|GT01|Lap trinh Huong doi tuong C++|Nguyen Van A|CNTT|2024|85000|3|OOP|3
-GiaoTrinh|GT02|Giai tich 2|Le Van C|ToanHoc|2022|65000|3|Giai tich|2
-SachThamKhao|TK01|Cau truc du lieu va Giai thuat|Tran Thi B|CNTT|2023|120000|1|KHMT|Tieng Viet
-TapChi|TC01|Tap chi Vat ly va Cong nghe|Nhieu tac gia|KhoaHoc|2025|45000|0|12|5|ISSN-1234|Vat ly
